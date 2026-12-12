@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PanamaMatrix
 ## Off-Heap Quantitative Pricing Engine
 
@@ -97,3 +98,7 @@ PanamaMatrix/
 
 ### Project status
 Week 1 foundation. Vector API acceleration, C interop, advanced financial Greeks, market-data ingestion, and production-scale load testing are later milestones.
+=======
+# Aero_Thread
+Enterprise Java payment gateway using Java 25 Virtual Threads
+>>>>>>> origin/main
